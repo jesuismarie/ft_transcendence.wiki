@@ -1,6 +1,4 @@
-# ft_transcendence Wiki
-
-## Welcome to the ft_transcendence Wiki!
+# Welcome to the ft_transcendence Wiki!
 This wiki is a comprehensive guide to developing the **ft_transcendence** project. You will find all necessary documentation, technical requirements, work plans, and additional information for the project implementation.
 
 ## Table of Contents
