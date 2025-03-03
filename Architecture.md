@@ -1,0 +1,1 @@
+TODO: Add description of Microservices architecture, and what services we have in the scope of this project.
