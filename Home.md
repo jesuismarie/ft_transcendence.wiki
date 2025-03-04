@@ -25,10 +25,6 @@ This project marks the end of our journey through 42 School Common Core and aims
 - Time management and efficient workflow strategies.
 
 ## Technical Requirements
-Here, we provide an overview of the technological stack and the architecture of our application, as well as the technical limitations imposed on its use in this project's scope.
-
-
-## Product Requirements
 Here we describe the functionality requirements of the project. As this project's scope is big, we divided it into specific sections or modules.
 ### Modules
 The project consists of the modules listed below:
