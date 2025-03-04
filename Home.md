@@ -1,13 +1,6 @@
 # Welcome to the ft_transcendence Wiki!
 This wiki is a comprehensive guide to developing the **ft_transcendence** project. You will find all necessary documentation, technical requirements, work plans, and additional information for the project implementation.
 
-## Table of Contents
-- [Project Overview](#project-overview)
-- [Technical Requirements](#technical-requirements)
-- [Tentative Work Plan](#tentative-work-plan)
-- [Modules](#modules)
-
-
 ---
 
 ## Project Overview
@@ -23,19 +16,6 @@ This project marks the end of our journey through 42 School Common Core and aims
 - Dependency handling and conflict management between different modules.
 - Our self-confidence by tackling new and challenging tasks.
 - Time management and efficient workflow strategies.
-
-## Technical Requirements
-Here we describe the functionality requirements of the project. As this project's scope is big, we divided it into specific sections or modules.
-### Modules
-The project consists of the modules listed below:
-- Web
-- User Management
-- Gameplay and User Experience
-
-- AI-Algo
-- Cybersecurity
-- DevOps
-- Accessibility
 
 ## Tentative Work Plan
 A structured roadmap outlining the planned phases of development, including:
