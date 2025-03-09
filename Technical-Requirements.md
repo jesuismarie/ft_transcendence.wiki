@@ -69,7 +69,7 @@ This module addresses key aspects of user interactions and access control within
 - Each user must have a profile to display stats, such as wins and losses.
 - Each user has a **Match History**, including 1v1 games, dates, and relevant details, accessible to logged-in users.
 - Duplicate usernames/emails must be logically managed.
-#### 🟥 **Remote Authentication Module**
+#### 🟨 **Remote Authentication Module**
 In this module, the goal is to implement the following authentication system: Google Sign-in. Key features and objectives include:
 - Integrate the authentication system, allowing users to securely sign in.
 - Obtain the necessary credentials and permissions from the authority to enable secure login.
